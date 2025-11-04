@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #FAF9F6;
+    }
+
+    header {
+      background-color: black;
+      color: white;
+      text-align: center;
+      padding: 40px 0 20px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 36px;
+    }
+
+    header p {
+      margin-top: 5px;
+      font-size: 18px;
+    }
+
+    section {
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .projects-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .project-box {
+      background-color: white;
+      text-align: center;
+      width: 220px;
+      padding: 30px 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      transition: transform 0.2s ease;
+    }
+
+    .project-box:hover {
+      transform: translateY(-5px);
+    }
+
+    .project-box h3 {
+      margin-bottom: 10px;
+    }
+
+    .fourth {
+      background-color: white;
+      text-align: center;
+      padding: 40px;
+      border-radius: 10px;
+      margin: 50px auto 0;
+      width: 100%;
+      max-width: 400px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .fourth h1 {
+      margin-bottom: 25px;
+      font-size: 26px;
+      color: #222;
+    }
+
+    .fourth input,
+    .fourth textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 15px;
+    }
+
+    .fourth input:focus,
+    .fourth textarea:focus {
+      border-color: #333;
+      outline: none;
+    }
+
+    .fourth textarea {
+      resize: none;
+      height: 120px;
+    }
+
+    .fourth button {
+      background-color: #111;
+      color: white;
+      border: none;
+      padding: 12px;
+      width: 100%;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+    .fourth button:hover {
+      background-color: #333;
+    }
+
+    footer {
+      background-color: black;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Youssef Moustafa</h1>
+    <p>IT | Network Engineer | Football Manager</p>
+  </header>
+
+  <section>
+    <h1>About Me</h1>
+    <p>Hello, I'm Youssef Moustafa. I am a passionate network engineer who aims to build and enhance the network systems
+      in Egypt.</p>
+  </section>
+
+  <section>
+    <h1>Projects</h1>
+
+    <div class="projects-container">
+      <div class="project-box">
+        <h3>Project 1</h3>
+        <p>Design of CPU using VHDL</p>
+      </div>
+
+      <div class="project-box">
+        <h3>Project 2</h3>
+        <p>Washing Machine Software</p>
+      </div>
+
+      <div class="project-box">
+        <h3>Project 3</h3>
+        <p>Real Life Network System</p>
+      </div>
+    </div>
+
+    <div class="fourth">
+      <h1>Contact Me</h1>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+
+  </section>
+
+  <footer>
+    Eng. Youssef Moustafa
+  </footer>
+
+</body>
+</html>
